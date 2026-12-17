@@ -10,7 +10,7 @@
    <h2>
    Glad to see you here!:
      <h4>
-     I’m Oussama Bouhrir, a Computer Science graduate from UM6P – 1337 MED, part of the 42 Network. I’m a software developer with a strong interest in building practical, scalable solutions and continuously expanding my technical expertise.
+     I’m Oussama Bouhrir, a Computer Science graduate from 42 Paris. I’m a software developer with a strong interest in building practical, scalable solutions and continuously expanding my technical expertise.
 
 My experience spans web development, software engineering, and various areas of computer science. I enjoy exploring new technologies, understanding how systems work, and applying what I learn to solve real-world problems.
 
