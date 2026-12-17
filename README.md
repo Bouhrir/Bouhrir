@@ -2,7 +2,7 @@
 <!-- <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="900" alt="animated hello"> -->
 <br><br>
 
-[![Portfolio Badge](https://img.shields.io/badge/Portfolio-000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://obouhrir.tech)
+[![Portfolio Badge](https://img.shields.io/badge/Portfolio-000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://obouhrir.vercel.app)
 [![Gmail Badge](https://img.shields.io/badge/Gmail-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bouhrir26@gmail.com)
 [![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oussama-bouhrir-8492a623/)
 [![Discord Badge](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/)
@@ -24,9 +24,6 @@ Languages and Tools
 
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,bash,vscode,github,git,visualstudio,js,django,python)](https://skillicons.dev)
 <br>
-
-## My Badge
-[![<obouhrir>'s 42 stats](https://badge.mediaplus.ma/darkblue/obouhrir)](https://github.com/oakoudad/badge42)
 
 ## My Stats
 
